@@ -28,13 +28,13 @@ Download diagram SVG
 # How to Run Locally
 
 1. Clone the repository:bash
-git clone https://github.com/your-username/Customer-Sentiment-Analysis.git
+https://github.com/anjalisaini7296-alt/Message-Sentiment-Classifier.git   
 cd Customer-Sentiment-Analysis
 Use code with caution.
-2. Install required libraries:bash
+3. Install required libraries:bash
 pip install -r requirements.txt
 Use code with caution.
-3. Run the Streamlit web app:bash
+4. Run the Streamlit web app:bash
 streamlit run message_ui.py
 Use code with caution.
 
