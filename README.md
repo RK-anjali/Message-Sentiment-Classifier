@@ -11,7 +11,16 @@ A Machine Learning web application built with Python and Streamlit that classifi
 • Language: Python
 • Libraries: pandas, scikit-learn, matplotlib, joblib, streamlit
 
-# Project Structure
+##  Project Structure
+* **`config.py`** – Configuration settings, file paths, and labels
+* **`customer_part.py`** – Customer input and data handling module
+* **`sentiment_part.py`** – Sentiment prediction logic
+* **`reply_part.py`** – Automated response generation module
+* **`message_ui.py`** – Streamlit web application interface
+* **`main1.py`** – Main script integrating all modules
+* **`train.ipynb`** – Model training, evaluation, and graphs
+* **`sentiment_model.pkl` & `sentiment_vectorizer.pkl`** – Saved ML model and TF-IDF vectorizer
+* **`requirements.txt`** – Project dependencies
 
 Show Code
 Download diagram SVG
